@@ -1,0 +1,16 @@
+{
+  "corsRules": [
+    {
+      "corsRuleName": "allow-production",
+      "allowedOrigins": [
+        "https://f1ow.link",
+        "https://www.f1ow.link",
+        "http://localhost:5173",
+        "http://localhost:3000"
+      ],
+      "allowedHeaders": ["*"],
+      "allowedOperations": ["s3_put", "s3_get"],
+      "maxAgeSeconds": 3600
+    }
+  ]
+}
